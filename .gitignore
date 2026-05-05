@@ -1,0 +1,17 @@
+# Dep directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Env vars
+.env
+backend/.env
+frontend/.end
+
+# Build outputs
+dist/
+build/
+.next/
+
+# OS generated files
+.DS_Store
